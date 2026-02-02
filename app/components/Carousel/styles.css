@@ -1,0 +1,91 @@
+/* Apply default styling for all elements */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #000;
+}
+
+.slider {
+  margin: 0 20px;
+  overflow: hidden;
+  padding: 2rem 0;
+}
+
+.slider img {
+  width: 100%;
+  border-radius: 10px;
+  height: 480px;
+}
+
+/* Adjust height for xs and sm screens */
+@media (max-width: 640px) {
+  .slider img {
+    height: 320px;
+  }
+}
+
+/* Ensure the carousel container has relative positioning */
+.custom-carousel {
+  position: relative;  /* Ensures stacking context */
+}
+
+/* Forcefully target the carousel arrows with correct z-index */
+.custom-carousel .react-multi-carousel-container .react-multi-carousel-arrow {
+  position: absolute !important;  /* Ensure arrows are absolutely positioned */
+  z-index: 1 !important;           /* Set z-index to 1 */
+}
+
+/* Ensure the dots are styled properly */
+.custom-dot-list-style button {
+  border: none;
+  background: rgb(255, 68, 68);
+}
+
+.react-multi-carousel-dot.react-multi-carousel-dot--active button {
+  background: rgb(255, 68, 68) !important;
+}
+
+/* Styling for custom arrows */
+.custom-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.4); /* Semi-transparent dark background */
+  color: white;  /* Arrow color */
+  width: 40px;   /* Smaller width for the circular background */
+  height: 40px;  /* Smaller height for the circular background */
+  border-radius: 50%;  /* Ensure perfect circle */
+  cursor: pointer;
+  z-index: 1; /* Ensure the arrows have z-index of 1 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px; /* Smaller arrow size */
+  transition: background-color 0.3s ease, transform 0.3s ease; /* Smooth transitions */
+}
+
+/* Position left arrow */
+.custom-left-arrow {
+  left: 10px; /* Position to the left side */
+}
+
+/* Position right arrow */
+.custom-right-arrow {
+  right: 10px; /* Position to the right side */
+}
+
+/* Hover effect: Darker background and slight scale */
+.custom-arrow:hover {
+  background-color: rgba(0, 0, 0, 0.6); /* Darken background on hover */
+  transform: translateY(-50%) scale(1.1); /* Slightly enlarge on hover */
+}
+
+/* Optional: Make sure the arrows appear well on all screen sizes */
+.arrow {
+  font-size: 18px; /* Adjust size of the arrow icon */
+  font-weight: bold;
+}

@@ -1,0 +1,58 @@
+{
+  "name": "decordinbaloane",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "gen:gallery": "node scripts/generate-gallery-slides.cjs"
+    
+  },
+  "dependencies": {
+    "@chakra-ui/react": "^2.8.2",
+    "@emotion/react": "^11.11.4",
+    "@emotion/styled": "^11.11.5",
+    "@headlessui/react": "^1.7.14",
+    "@heroicons/react": "^2.0.18",
+    "@mynaui/icons-react": "^0.3.9",
+    "@tailwindcss/forms": "^0.5.7",
+    "@types/node": "20.2.0",
+    "@types/nodemailer": "^6.4.15",
+    "@types/react": "18.2.6",
+    "@types/react-dom": "18.2.4",
+    "autoprefixer": "10.4.14",
+    "axios": "^1.7.7",
+    "cloudinary": "^2.5.1",
+    "eslint": "8.40.0",
+    "eslint-config-next": "13.4.2",
+    "framer-motion": "^11.2.10",
+    "googleapis": "^144.0.0",
+    "lucide-react": "^0.544.0",
+    "next": "^14.2.4",
+    "next-auth": "^4.24.10",
+    "next-seo": "^6.5.0",
+    "nodemailer": "^6.9.13",
+    "postcss": "8.4.23",
+    "react": "18.2.0",
+    "react-awesome-reveal": "^4.2.3",
+    "react-dom": "18.2.0",
+    "react-floating-whatsapp": "^5.0.8",
+    "react-icons": "^5.2.1",
+    "react-image-lightbox": "^5.1.4",
+    "react-multi-carousel": "^2.8.6",
+    "react-photo-album": "^2.4.0",
+    "react-slick": "^0.29.0",
+    "slick-carousel": "^1.8.1",
+    "swiper": "^12.0.1",
+    "tailwindcss": "3.3.2",
+    "typescript": "5.0.4",
+    "yet-another-react-lightbox": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/react-slick": "^0.23.10",
+    "image-size": "^2.0.2"
+  }
+  
+}
